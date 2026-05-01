@@ -1,0 +1,4 @@
+interface:
+  display_name: "CRA"
+  short_description: "NVIDIA Enterprise RA sizing assistant"
+  default_prompt: "Use $cra to answer a sizing, architecture, or deployment question for NVIDIA Enterprise RA."
